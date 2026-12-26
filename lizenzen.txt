@@ -1,0 +1,11 @@
+Mix-Studio benutzt freie Software. Danke an alle, die daran arbeiten.
+
+LAME (MP3-Encoder, als WebAssembly)   LGPL 2.0 oder neuer   https://lame.sourceforge.io
+  Quelltext und Bauanleitung der benutzten Fassung 0.7.0:
+  https://github.com/arseneyr/wasm-media-encoders
+wasm-media-encoders                   MIT          https://github.com/arseneyr/wasm-media-encoders
+React                                 MIT          https://github.com/facebook/react
+zustand                               MIT          https://github.com/pmndrs/zustand
+idb                                   ISC          https://github.com/jakearchibald/idb
+Chakra Petch                          OFL 1.1      https://github.com/cadsondemak/Chakra-Petch
+JetBrains Mono                        OFL 1.1      https://github.com/JetBrains/JetBrainsMono
